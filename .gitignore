@@ -1,0 +1,6 @@
+out/
+data/
+test/README.md
+src/btree/
+src/parser/
+src/planner/
